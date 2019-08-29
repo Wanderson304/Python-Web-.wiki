@@ -1,7 +1,8 @@
 **Django**
 
 **Django RESTful**<br>
-dica do: Fabio C. B. da Luz<br>
+
+Dica do: Fabio C. B. da Luz<br>
 
 Documentação -> https://www.djangoproject.com/<br>
 Plugin/Extensão útil -> http://www.django-rest-framework.org/<br>
