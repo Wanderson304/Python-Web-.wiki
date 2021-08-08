@@ -8,7 +8,7 @@ Exemplo -> http://blog.miguelgrinberg.com/post/designing-a-restful-api-using-fla
 
 **Formação**
 
-1.1 - [Curso Flask](https://www.youtube.com/playlist?list=PLWhiA_CuQkbBhvPojHOPY81BmDt2eSfgI) - ... <br>
+1.1 - [Curso Flask](https://www.youtube.com/playlist?list=PLWhiA_CuQkbBhvPojHOPY81BmDt2eSfgI) - Aula 03 - OK <br>
 1.2 - [Arquitetura Definitiva para o Projeto Web Com Python e Flask - Pyjamas 2019](https://www.youtube.com/watch?v=-qWySnuoaTM&list=PLjSf4DcGBdiHcpYGF5vWKBoo32c-xjXuZ&index=18) <br>
 1.3 - [REST APIs com Python e Flask](https://www.udemy.com/rest-apis-com-python-e-flask/) <br>
 1.4 - [Criando API Rest com Flask](https://www.udemy.com/course/criando-rest-api-com-flask-crie-uma-loja-virtual/) <br>
