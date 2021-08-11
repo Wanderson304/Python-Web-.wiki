@@ -50,6 +50,7 @@ Exemplo -> http://blog.miguelgrinberg.com/post/designing-a-restful-api-using-fla
 [Tech Talk Python Pro: Projetando e documentando sua API RESTful com Swagger](https://www.youtube.com/watch?v=7rbMf9KHq4Q) <br>
 [COMO DOCUMENTAR UMA API REST? - SWAGGER + FLASK](https://www.youtube.com/watch?v=wfVpAzhg6e0) <br>
 [Documentando uma API RESTful, ferramentas e timing | Podcast FalaDev #18](https://www.youtube.com/watch?v=QBenZ7xpZds) <br>
+[Entendendo e documentando REST / RESTful APIs](https://www.udemy.com/course/restful-apis/) <br>
 
 
 
