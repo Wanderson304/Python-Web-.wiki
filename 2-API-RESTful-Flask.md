@@ -42,11 +42,11 @@ Exemplo -> http://blog.miguelgrinberg.com/post/designing-a-restful-api-using-fla
 
 **Teste**
 
-[Live de Python #134 - Testes em APIs REST](https://www.youtube.com/watch?v=RPWQoAFZelo) <br>
-[Como Testar Acesso a uma API com Python](https://www.youtube.com/watch?v=Wx9L5RnDFoY) <br>
-1 - [Semana do Teste de API - Noite 1](https://www.youtube.com/watch?v=KRkHfmYNyQU) <br>
-2 - [Semana do Teste de API - Noite 2](https://www.youtube.com/watch?v=7kQ7b0BUlM0) <br> 
-3 - [Semana de Teste de API - Noite 3](https://www.youtube.com/watch?v=yDjZyPUgrMc) <br>
+0 - [Live de Python #134 - Testes em APIs REST](https://www.youtube.com/watch?v=RPWQoAFZelo) <br>
+1 - [Como Testar Acesso a uma API com Python](https://www.youtube.com/watch?v=Wx9L5RnDFoY) <br>
+2 - [Semana do Teste de API - Noite 1](https://www.youtube.com/watch?v=KRkHfmYNyQU) <br>
+3 - [Semana do Teste de API - Noite 2](https://www.youtube.com/watch?v=7kQ7b0BUlM0) <br> 
+44 - [Semana de Teste de API - Noite 3](https://www.youtube.com/watch?v=yDjZyPUgrMc) <br>
 
 **Doc de API**
 
