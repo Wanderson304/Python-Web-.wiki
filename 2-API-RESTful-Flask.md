@@ -17,6 +17,10 @@ Exemplo -> http://blog.miguelgrinberg.com/post/designing-a-restful-api-using-fla
 2.1 - [Flask Masterclass - Desenvolvendo aplicações web com python](https://www.udemy.com/course/criando-aplicacoes-com-flask-docker/) <br>
 2.2 - [Advanced REST APIs with Flask and Python](https://www.udemy.com/course/advanced-rest-apis-flask-python/) <br>
 
+3.1 - [Criando Aplicações com ReactJS E Flask](https://www.youtube.com/watch?v=fRxoFrRR65g) <br>
+3.2 - [Python Flask, React Hooks & MongoDB CRUD](https://www.youtube.com/watch?v=D1W8H4Rkb9A) <br>
+3.3 - [Python Flask & REACT.JS Full Stack (Python Back-end React Front-end)](https://www.youtube.com/watch?v=msEmUtYqVV0) <br>
+
 **Outros**
 
 3.1 - [Flask Drops 1: Introdução ao HTTP - Curso De Python com Bruno Rocha](https://www.youtube.com/watch?v=GVTEyLNyGWE&list=PLjSf4DcGBdiHcpYGF5vWKBoo32c-xjXuZ&index=24) <br>
