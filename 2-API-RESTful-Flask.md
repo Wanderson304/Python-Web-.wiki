@@ -2,9 +2,10 @@
 
 **Flask RESTful**<br>
 
-Documentação -> http://flask.pocoo.org<br>
-Extensão util -> http://flask-restful.readthedocs.org<br>
-Exemplo -> http://blog.miguelgrinberg.com/post/designing-a-restful-api-using-flask-restful<br>
+[Documentação](http://flask.pocoo.org)<br>
+[Extensão util](http://flask-restful.readthedocs.org)<br>
+[Exemplo](http://blog.miguelgrinberg.com/post/designing-a-restful-api-using-flask-restful)<br>
+[Github Flask Extensions](https://github.com/flask-extensions) <br>
 
 **Formação**
 
