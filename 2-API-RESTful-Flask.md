@@ -10,7 +10,7 @@
 **Formação**
 
 1.1 - [Curso Flask](https://www.youtube.com/playlist?list=PLWhiA_CuQkbBhvPojHOPY81BmDt2eSfgI) - OK<br>
-1.2 - [Arquitetura Definitiva para o Projeto Web Com Python e Flask - Pyjamas 2019](https://www.youtube.com/watch?v=-qWySnuoaTM&list=PLjSf4DcGBdiHcpYGF5vWKBoo32c-xjXuZ&index=18) - 28:50 ... <br>
+1.2 - [Arquitetura Definitiva para o Projeto Web Com Python e Flask - Pyjamas 2019](https://www.youtube.com/watch?v=-qWySnuoaTM&list=PLjSf4DcGBdiHcpYGF5vWKBoo32c-xjXuZ&index=18) - OK<br>
 1.2 - [Highlight: Organizando as pastas de um Projeto Flask - Python](https://www.youtube.com/watch?v=B0fyghB8BHc&list=PLjSf4DcGBdiHcpYGF5vWKBoo32c-xjXuZ&index=6) <br>
 1.3 - [REST APIs com Python e Flask](https://www.udemy.com/rest-apis-com-python-e-flask/) <br>
 1.4 - [Criando API Rest com Flask](https://www.udemy.com/course/criando-rest-api-com-flask-crie-uma-loja-virtual/) <br>
