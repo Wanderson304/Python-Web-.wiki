@@ -15,6 +15,7 @@
 1.2 - [Highlight: Testando a app Flask com Pytest - Python 🐍](https://www.youtube.com/watch?v=Z1RdTV72W6I&list=PLjSf4DcGBdiHcpYGF5vWKBoo32c-xjXuZ&index=6) - ... <br>
 1.3 - [REST APIs com Python e Flask](https://www.udemy.com/rest-apis-com-python-e-flask/)<br>
 1.4 - [Criando API Rest com Flask](https://www.udemy.com/course/criando-rest-api-com-flask-crie-uma-loja-virtual/) <br>
+1.5 - [Desenvolvimento avançado Python com Flask e REST API](https://digitalinnovation.one/cursos/desenvolvimento-avancado-de-rest-api-com-flask) <br>
 
 2.0 - [Consumindo API do Docker com Python com Robert Silva](https://www.youtube.com/watch?v=G7hK5b4q9KI) <br>
 2.1 - [Flask Masterclass - Desenvolvendo aplicações web com python](https://www.udemy.com/course/criando-aplicacoes-com-flask-docker/) <br>
