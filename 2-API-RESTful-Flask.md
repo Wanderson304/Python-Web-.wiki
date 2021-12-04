@@ -12,8 +12,7 @@
 1.1 - [Curso Flask](https://www.youtube.com/playlist?list=PLWhiA_CuQkbBhvPojHOPY81BmDt2eSfgI) - OK<br>
 1.2 - [Arquitetura Definitiva para o Projeto Web Com Python e Flask - Pyjamas 2019](https://www.youtube.com/watch?v=-qWySnuoaTM&list=PLjSf4DcGBdiHcpYGF5vWKBoo32c-xjXuZ&index=18) - OK<br>
 1.2 - [Highlight: Organizando as pastas de um Projeto Flask - Python](https://www.youtube.com/watch?v=B0fyghB8BHc&list=PLjSf4DcGBdiHcpYGF5vWKBoo32c-xjXuZ&index=6) - OK<br>
-1.2 - [Highlight: Testando a app Flask com Pytest - Python 🐍](https://www.youtube.com/watch?v=Z1RdTV72W6I&list=PLjSf4DcGBdiHcpYGF5vWKBoo32c-xjXuZ&index=6) - ... <br>
-1.3 - [REST APIs com Python e Flask](https://www.udemy.com/rest-apis-com-python-e-flask/)<br>
+1.3 - [REST APIs com Python e Flask](https://www.udemy.com/rest-apis-com-python-e-flask/) - ...<br>
 1.4 - [Criando API Rest com Flask](https://www.udemy.com/course/criando-rest-api-com-flask-crie-uma-loja-virtual/) <br>
 1.5 - [Desenvolvimento avançado Python com Flask e REST API](https://digitalinnovation.one/cursos/desenvolvimento-avancado-de-rest-api-com-flask) <br>
 
@@ -52,6 +51,7 @@ _**Flask + React**_
 
 **Teste**
 
+0 - [Highlight: Testando a app Flask com Pytest - Python 🐍](https://www.youtube.com/watch?v=Z1RdTV72W6I&list=PLjSf4DcGBdiHcpYGF5vWKBoo32c-xjXuZ&index=6) - ... <br>
 0 - [Live de Python #134 - Testes em APIs REST](https://www.youtube.com/watch?v=RPWQoAFZelo) <br>
 1 - [Como Testar Acesso a uma API com Python](https://www.youtube.com/watch?v=Wx9L5RnDFoY) <br>
 2 - [Semana do Teste de API - Noite 1](https://www.youtube.com/watch?v=KRkHfmYNyQU) <br>
