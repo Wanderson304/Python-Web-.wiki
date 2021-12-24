@@ -16,6 +16,7 @@
 1.4 - [Criando API Rest com Flask](https://www.udemy.com/course/criando-rest-api-com-flask-crie-uma-loja-virtual/) <br>
 1.5 - [Desenvolvimento avançado Python com Flask e REST API](https://digitalinnovation.one/cursos/desenvolvimento-avancado-de-rest-api-com-flask) <br>
 
+2.0 - [Python Flask & Mongodb REST API (PyMongo & Flask)](https://www.youtube.com/watch?v=GsCCyN3fRoI) <br>
 2.0 - [Consumindo API do Docker com Python com Robert Silva](https://www.youtube.com/watch?v=G7hK5b4q9KI) <br>
 2.1 - [Flask Masterclass - Desenvolvendo aplicações web com python](https://www.udemy.com/course/criando-aplicacoes-com-flask-docker/) <br>
 2.2 - [Advanced REST APIs with Flask and Python](https://www.udemy.com/course/advanced-rest-apis-flask-python/) <br>
