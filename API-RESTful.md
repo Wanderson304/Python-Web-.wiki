@@ -2,9 +2,9 @@
 
 **FastAPI**
 
-Documentação -> https://fastapi.tiangolo.com/<br>
-Extensão util -> https://github.com/topics/fastapi-extension<br>
-Exemplo -> https://fastapi.tiangolo.com/pt/tutorial/first-steps/<br>
+[Documentação](https://fastapi.tiangolo.com/)<br>
+[Extensão util](https://github.com/topics/fastapi-extension)<br>
+[Exemplo](https://fastapi.tiangolo.com/pt/tutorial/first-steps/)<br>
 Curso I -> [API SIMPLES COM FASTAPI | DO ZERO A ENDPOINTS DOCUMENTADOS](https://www.youtube.com/watch?v=9vRpj0RbkBg)<br>
 Curso II -> [Introdução Curso FastAPI do Zero Até o Deploy](https://www.youtube.com/watch?v=e-ff52oMY8M&list=PLJHVw_wMqnI-eX95g9U_W941l_yWsIDIL)<br>
 
