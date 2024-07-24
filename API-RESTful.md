@@ -7,6 +7,7 @@
 [Exemplo](https://fastapi.tiangolo.com/pt/tutorial/first-steps/)<br>
 Curso I -> [API SIMPLES COM FASTAPI | DO ZERO A ENDPOINTS DOCUMENTADOS](https://www.youtube.com/watch?v=9vRpj0RbkBg)<br>
 Curso II -> [Introdução Curso FastAPI do Zero Até o Deploy](https://www.youtube.com/watch?v=e-ff52oMY8M&list=PLJHVw_wMqnI-eX95g9U_W941l_yWsIDIL)<br>
+Curso III -> [Curso de FastAPI - Sincrono](https://www.youtube.com/playlist?list=PLOQgLBuj2-3IuFbt-wJw2p2NiV9WTRzIP) <br>
 
 **Flask**<br>
 
