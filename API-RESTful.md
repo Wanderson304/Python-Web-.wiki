@@ -1,6 +1,15 @@
 **API RESTful**
 
+**FastAPI**
+
+Documentação -> https://fastapi.tiangolo.com/<br>
+Extensão util -> https://github.com/topics/fastapi-extension<br>
+Exemplo -> https://fastapi.tiangolo.com/pt/tutorial/first-steps/<br>
+Curso I -> [API SIMPLES COM FASTAPI | DO ZERO A ENDPOINTS DOCUMENTADOS](https://www.youtube.com/watch?v=9vRpj0RbkBg)<br>
+Curso II -> [Introdução Curso FastAPI do Zero Até o Deploy](https://www.youtube.com/watch?v=e-ff52oMY8M&list=PLJHVw_wMqnI-eX95g9U_W941l_yWsIDIL)<br>
+
 **Flask**<br>
+
 Documentação -> http://flask.pocoo.org<br>
 Extensão util -> http://flask-restful.readthedocs.org<br>
 Exemplo -> http://blog.miguelgrinberg.com/post/designing-a-restful-api-using-flask-restful<br>
@@ -8,7 +17,6 @@ Curso I -> [Curso Flask](https://www.youtube.com/playlist?list=PLWhiA_CuQkbBhvPo
 Curso II -> [REST APIs com Python e Flask](https://www.udemy.com/rest-apis-com-python-e-flask/)
 
 **Django**<br>
-dica do: Fabio C. B. da Luz<br>
 
 Documentação -> https://www.djangoproject.com/<br>
 Plugin/Extensão útil -> http://www.django-rest-framework.org/<br>
