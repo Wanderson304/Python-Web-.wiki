@@ -10,6 +10,15 @@ Associado a [Data-Engineer/Api](https://github.com/Wanderson304/Data-Engineer/wi
 [Exemplo](https://fastapi.tiangolo.com/pt/tutorial/first-steps/)<br>
 
 Curso I -> [Desvendando o FastAPI: Crie uma API Completa com CRUD e Documentação em Poucos Minutos!](https://www.youtube.com/watch?v=9vRpj0RbkBg) <br>
+Curso I -> [Criando uma aplicação de API com FastAPI em Python](https://www.youtube.com/watch?v=6khh3wzchls&list=PLpR64__9KIqDPdfAi_b1QAVrdrtG-pO11) <br> 
+Curso I -> [Criando uma aplicação de API com FastAPI em Python - Parte 2](https://www.youtube.com/watch?v=tTRxGVSGUMI) <br>
+Curso I -> [[FastAPI] Acessando bancos de dados - Leitura de dados (parte 01)](https://www.youtube.com/watch?v=V8nt6hCopx0) <br>
+Curso I -> [[FastAPI] Acessando bancos de dados - Inserindo dados e prevenindo injeções SQL (parte 02)](https://www.youtube.com/watch?v=mqkxgvfl75o) <br>
+
+Curso I -> [FastAPI do Zero Até o Deploy](https://www.youtube.com/watch?v=e-ff52oMY8M&list=PLJHVw_wMqnI-eX95g9U_W941l_yWsIDIL) <br>
+Curso I -> [Autenticação no FastAPI com JWT ](https://www.youtube.com/watch?v=l9pM5yYamPY&list=PLyIsgi-C8ysKOAUEWI-Ehv37AiEKGtWj1) <br>
+
+
 Curso I -> [Backend com Python & FastAPI](https://www.youtube.com/playlist?list=PLuhCJtW2i-wKK9HjfYJI4RIcd9AMIi88k) <br>
 Curso I -> [FastAPI Curso: 0 Descripción Básica del Framework Web para la Creación de APIs FastAPI](https://www.youtube.com/watch?v=UI48zzl2TBU&list=PL2PZw96yQChzll2RHgViiQ8eUvIQycAVl) <br>
 Curso I -> [API SIMPLES COM FASTAPI | DO ZERO A ENDPOINTS DOCUMENTADOS](https://www.youtube.com/watch?v=9vRpj0RbkBg)<br>
