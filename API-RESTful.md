@@ -9,9 +9,11 @@ Associado a [Data-Engineer/Api](https://github.com/Wanderson304/Data-Engineer/wi
 [Extensão util](https://github.com/topics/fastapi-extension)<br>
 [Exemplo](https://fastapi.tiangolo.com/pt/tutorial/first-steps/)<br>
 
+Curso I -> [Backend com Python & FastAPI](https://www.youtube.com/playlist?list=PLuhCJtW2i-wKK9HjfYJI4RIcd9AMIi88k) <br>
+Curso I -> [FastAPI Curso: 0 Descripción Básica del Framework Web para la Creación de APIs FastAPI](https://www.youtube.com/watch?v=UI48zzl2TBU&list=PL2PZw96yQChzll2RHgViiQ8eUvIQycAVl) <br>
 Curso I -> [API SIMPLES COM FASTAPI | DO ZERO A ENDPOINTS DOCUMENTADOS](https://www.youtube.com/watch?v=9vRpj0RbkBg)<br>
 Curso II -> [Introdução Curso FastAPI do Zero Até o Deploy](https://www.youtube.com/watch?v=e-ff52oMY8M&list=PLJHVw_wMqnI-eX95g9U_W941l_yWsIDIL)<br>
-Curso III -> [Curso de FastAPI - Sincrono](https://www.youtube.com/playlist?list=PLOQgLBuj2-3IuFbt-wJw2p2NiV9WTRzIP) - [leitura Obrigatória](https://fastapidozero.dunossauro.com/01/)<br>
+Curso III -> [Curso de FastAPI - Sincrono](https://www.youtube.com/watch?v=QShMRcicxnE&list=PLOQgLBuj2-3IuFbt-wJw2p2NiV9WTRzIP) - [leitura Obrigatória](https://fastapidozero.dunossauro.com/01/)<br>
 
 **Flask**<br>
 
