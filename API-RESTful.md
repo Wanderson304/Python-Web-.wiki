@@ -1,5 +1,6 @@
 **API RESTful**
 
+Associado a [Arquitetura-de-API](https://github.com/Wanderson304/Dev-NodeJS/wiki/Arquitetura-de-API) <br>
 Associado a [Data-Engineer/Api](https://github.com/Wanderson304/Data-Engineer/wiki/Api) <br>
 
 **FastAPI**
