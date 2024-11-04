@@ -9,7 +9,7 @@ Associado a [Data-Engineer/Api](https://github.com/Wanderson304/Data-Engineer/wi
 [Extensão util](https://github.com/topics/fastapi-extension)<br>
 [Exemplo](https://fastapi.tiangolo.com/pt/tutorial/first-steps/)<br>
 
-Curso I -> [Desvendando o FastAPI: Crie uma API Completa com CRUD e Documentação em Poucos Minutos!](https://www.youtube.com/watch?v=9vRpj0RbkBg) <br>
+Curso I -> [Desvendando o FastAPI: Crie uma API Completa com CRUD e Documentação em Poucos Minutos!](https://www.youtube.com/watch?v=9vRpj0RbkBg) - 12:00 - ... <br>
 Curso I -> [Criando uma aplicação de API com FastAPI em Python](https://www.youtube.com/watch?v=6khh3wzchls&list=PLpR64__9KIqDPdfAi_b1QAVrdrtG-pO11) <br> 
 Curso I -> [Criando uma aplicação de API com FastAPI em Python - Parte 2](https://www.youtube.com/watch?v=tTRxGVSGUMI) <br>
 Curso I -> [[FastAPI] Acessando bancos de dados - Leitura de dados (parte 01)](https://www.youtube.com/watch?v=V8nt6hCopx0) <br>
