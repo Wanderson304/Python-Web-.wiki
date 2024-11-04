@@ -25,6 +25,8 @@ Curso I -> [API SIMPLES COM FASTAPI | DO ZERO A ENDPOINTS DOCUMENTADOS](https://
 Curso II -> [Introdução Curso FastAPI do Zero Até o Deploy](https://www.youtube.com/watch?v=e-ff52oMY8M&list=PLJHVw_wMqnI-eX95g9U_W941l_yWsIDIL)<br>
 Curso III -> [Curso de FastAPI - Sincrono](https://www.youtube.com/watch?v=QShMRcicxnE&list=PLOQgLBuj2-3IuFbt-wJw2p2NiV9WTRzIP) - [leitura Obrigatória](https://fastapidozero.dunossauro.com/01/)<br>
 
+[Criar Virtual Environments](https://fastapi.tiangolo.com/virtual-environments/) <br>
+
 **Flask**<br>
 
 Documentação -> http://flask.pocoo.org<br>
