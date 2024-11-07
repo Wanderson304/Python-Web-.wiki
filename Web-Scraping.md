@@ -14,7 +14,7 @@ Associado a [RPA](https://github.com/Wanderson304/RPA-Robotic-Process-Automation
 
 4 - [Python Web Scraping](https://www.udemy.com/course/python-web-scraping/?couponCode=KEEPLEARNING) <br>
 5 - [Webscraping com scrapy](https://www.udemy.com/course/webscraping-com-scrapy/) <br>
-6 [Série de Web scraping](https://www.youtube.com/playlist?list=PLFeyfVYazTkIYEFvAKB6SB-uJ-CWW4BrZ) - [[TOP]]<br>
+6 - [Série de Web scraping](https://www.youtube.com/playlist?list=PLFeyfVYazTkIYEFvAKB6SB-uJ-CWW4BrZ) - [[TOP]]<br>
 
 **CrewAI**
 
