@@ -10,7 +10,8 @@ Associado a [RPA](https://github.com/Wanderson304/RPA-Robotic-Process-Automation
 0 - [Web Scraping + Análises Exploratórias com Python](https://www.youtube.com/watch?v=ZwHlTol_pCc)<br>
 1 - [Live de Python #20 - Selenium / Web scraping #1](https://www.youtube.com/watch?v=MlzCElmtrxQ)<br>
 2 - [Live de Python #21 Beautifulsoup / Web scraping #2](https://www.youtube.com/watch?v=kktO7IOjpgs&t=145s)<br>
-3 - [Live de Python #22 Requests / Web scraping #3](https://www.youtube.com/watch?v=geGjMToK5u8)
+3.1 - [Live de Python #22 Requests / Web scraping #3](https://www.youtube.com/watch?v=geGjMToK5u8) <br>
+3.2 - [Web Scraping com Python](https://www.youtube.com/playlist?list=PLg3ZPsW_sghSkRacynznQeEs-vminyTQk) <br>
 
 4 - [Python Web Scraping](https://www.udemy.com/course/python-web-scraping/?couponCode=KEEPLEARNING) <br>
 5 - [Webscraping com scrapy](https://www.udemy.com/course/webscraping-com-scrapy/) <br>
