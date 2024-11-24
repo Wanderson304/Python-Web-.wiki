@@ -29,5 +29,6 @@ Associado a [RPA](https://github.com/Wanderson304/RPA-Robotic-Process-Automation
 **Outros**
 
 [Find Selectors for elements in seconds | SelectorGadget Demo](https://www.youtube.com/watch?v=l9KInPM-jSs) <br>
+[Cursos da Asimov](https://asimov.academy/cursos/#elementor-toc__heading-anchor-5) <br>
 
 
