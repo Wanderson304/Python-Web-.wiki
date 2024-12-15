@@ -1,6 +1,7 @@
 **Scraping com Python**
 
 Associado a [RPA](https://github.com/Wanderson304/RPA-Robotic-Process-Automation/wiki/1.0---Forma%C3%A7%C3%A3o) <br>
+Associado a [API-RESTful-FastAPI](https://github.com/Wanderson304/Python-Web-/wiki/1.1-API-RESTful-FastAPI) <br>
 Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev-Python/wiki/Manipula%C3%A7%C3%A3o-de-API) <br>
 
 **Scrapy**
