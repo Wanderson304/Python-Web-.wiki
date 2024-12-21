@@ -18,6 +18,7 @@ Associado a [Pytho-Dev/Manipulação de API](https://github.com/Wanderson304/Dev
 4 - [Python Web Scraping](https://www.udemy.com/course/python-web-scraping/?couponCode=KEEPLEARNING) <br>
 5 - [Webscraping com scrapy](https://www.udemy.com/course/webscraping-com-scrapy/) <br>
 6 - [Série de Web scraping](https://www.youtube.com/playlist?list=PLFeyfVYazTkIYEFvAKB6SB-uJ-CWW4BrZ) - [[TOP]]<br>
+7 - [Tudo Sobre Web Scraping](https://www.youtube.com/playlist?list=PL3WY3Y8Zc6wTwU3gYrm7eIV58ZI_5wAiq) <br>
 
 **CrewAI**
 
