@@ -32,7 +32,7 @@ Associado a [Azure-IA](https://github.com/Wanderson304/Azure-IA/wiki/Forma%C3%A7
 
 **Agente de Ias**
 
-[Formação criação de IA asimov](https://drive.google.com/drive/folders/1YwikjLcEVp6tpvKjQsKgH6JqDozKFEGX) - Está no Google Drive - <br>
+[Formação criação de IA asimov](https://drive.google.com/drive/folders/1YwikjLcEVp6tpvKjQsKgH6JqDozKFEGX) - Está no Google Drive <br>
 
 **Outros**
 
