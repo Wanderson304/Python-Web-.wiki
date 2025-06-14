@@ -32,7 +32,7 @@ Associado a [Azure-IA](https://github.com/Wanderson304/Azure-IA/wiki/Forma%C3%A7
 
 **Agente de Ias**
 
-[Formação criação de IA asimov]() Compre o curso em Telegram <br>
+[Formação criação de IA asimov]() Compre o curso em Telegram - <br>
 
 **Outros**
 
