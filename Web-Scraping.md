@@ -30,6 +30,10 @@ Associado a [Azure-IA](https://github.com/Wanderson304/Azure-IA/wiki/Forma%C3%A7
 7 - [Aprenda a criar agentes de IA com a CREW AI | IAs Generativas](https://www.youtube.com/watch?v=dRVCO4zFb0k) <br>
 7 - [CrewAI: Automatize Tarefas e Crie Equipes de IA no Colab](https://www.udemy.com/course/crewai-automacao-google-colab/?couponCode=ST8MT101424) <br>
 
+**Agente de Ias**
+
+[Formação criação de IA asimov]() Compre o curso em Telegram <br>
+
 **Outros**
 
 [Find Selectors for elements in seconds | SelectorGadget Demo](https://www.youtube.com/watch?v=l9KInPM-jSs) <br>
